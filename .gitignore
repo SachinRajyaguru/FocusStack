@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.swiftpm/
+Packages/
+
+# Binaries
+*.o
+*.out
+*.dSYM
+focus-cli
+focus-daemon
+focus-agent
+
+# Logs
+*.log
+
+# Local configs (DO NOT COMMIT)
+Config/local.json
+Config/*.override.json
+
+# Runtime state (VERY IMPORTANT)
+state/
+*.state
+*.lock
+
+# Secrets / credentials
+.env
+.env.*
+*.key
+*.pem
+
+# System-level generated files
+/etc/hosts.backup
+/etc/pf.conf.backup
+
+# Installer artifacts
+dist/
+pkg/
+
+# Temporary scripts
+*.tmp
+*.sh.save
